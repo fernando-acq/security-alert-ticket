@@ -1,6 +1,7 @@
 # 🚨 Security Alert Ticket - Phishing Incident Response
 
 Documentação completa de resposta a incidente de phishing com análise forense, contenção de malware e mitigação de ameaças.
+> **Nota:** O cenário do incidente documentado abaixo é baseado em um exercício prático do Google Cybersecurity Professional Certificate. A análise, documentação técnica e estruturação seguindo o NIST Incident Response Framework foram desenvolvidas por mim.
 
 ## 📋 Descrição
 
